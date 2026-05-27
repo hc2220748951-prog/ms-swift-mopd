@@ -1,0 +1,3 @@
+{"messages":[{"role":"user","content":"Solve 1+1."},{"role":"assistant","content":"2"}],"task":"reasoning"}
+{"messages":[{"role":"user","content":"Write a Python add function."},{"role":"assistant","content":"def add(a, b):\n    return a + b"}],"task":"codegen"}
+{"messages":[{"role":"user","content":"Plan how to inspect files and edit main.py."},{"role":"assistant","content":"Inspect the files, identify the target change, edit main.py, then run a focused check."}],"task":"agent"}
